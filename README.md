@@ -1,5 +1,4 @@
 # Tesla Stock Price Prediction
-
 Deep learning project to forecast Tesla (TSLA) adjusted closing price using
 SimpleRNN and LSTM models trained on daily OHLCV data from 2010 to 2020.
 
@@ -14,30 +13,9 @@ from historical market data, then compare the two model types on those horizons.
 ## Dataset
 
 **File:** TSLA.csv  
-**Source:** Yahoo Finance  
 **Period:** June 2010 to February 2020  
 **Rows:** 2,416 trading days  
 **Columns:** Date, Open, High, Low, Close, Adj Close, Volume
-
-The target variable throughout is `Adj Close` (adjusted for splits and dividends),
-which is the most accurate representation of realized price.
-
----
-
-## Project Structure
-
-```
-Tesla_Stock_Price_Prediction.ipynb   main notebook with all code and output
-README.md                            this file
-outputs/
-    01_eda.png                       EDA visualizations
-    02_training_loss.png             train vs validation loss curves
-    03_actual_vs_predicted.png       prediction plots for all models and horizons
-    04_rmse_comparison.png           bar chart comparing RMSE across configurations
-    05_residuals.png                 residual histograms
-    06_gridsearch_results.png        GridSearchCV cross-validation results
-    model_comparison.csv             numeric metrics table (MSE, RMSE, MAE, R2)
-```
 
 ---
 
@@ -246,10 +224,3 @@ pip install tensorflow scikit-learn scikeras pandas numpy matplotlib
 
 ---
 
-## Running the Notebook
-
-1. Place `TSLA.csv` in the same directory as the notebook.
-2. Install the requirements listed above.
-3. Open `Tesla_Stock_Price_Prediction.ipynb` in Jupyter Lab or Jupyter Notebook.
-4. Run all cells from top to bottom (Kernel > Restart and Run All).
-5. Output plots and the comparison CSV are written to the `outputs/` folder.
